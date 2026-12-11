@@ -36,12 +36,12 @@ Công thức chuẩn theo `RUBRIC.md`: `Mức đạt_i = clip((R2 - R1) / (Mục
 | Thành viên | Chỉ số R1 (đã khóa ở `member_report_v0.md`) | Mục tiêu R2 | Kết quả R2 (cùng đơn vị/mẫu số) | Mức đạt mục tiêu |
 | --- | --- | --- | --- | ---: |
 | Dung | `14` lỗi K1 bắt / `101` hộp `r1_L1_T` (**`1,39 lỗi/10 hộp`**, `1 E1` nặng) | `<= 0,70 lỗi/10 hộp`, `0 E1` | `0` lỗi K1 bắt / `98` hộp `r2_L1_T` (**`0,00 lỗi/10 hộp`**, `0 E1`)\* | **100%** |
-| Quang | `8` hộp `E8` K2 ghi thêm / `97` hộp `r1_L1_K1` ≤ 50 m (**`8,25%`**) | `<= 4,12%` | `0` hộp `E8` K2 ghi thêm / `68` hộp `r2_L5_K1` ≤ 50 m (**`0,00%`**)\* | **100%** |
+| Quang | `8` hộp `E8` K2 ghi thêm / `97` hộp `r1_L1_K1` ≤ 50 m (**`8,25%`**) | `<= 4,12%` (mục tiêu đề xuất) | `null`: K2 L5 giữ nguyên 68 hộp, chưa có bằng chứng kiểm đầy đủ để xác định tỷ lệ E8 | **0% theo rubric do thiếu số liệu so sánh** |
 | Trai | `6` lỗi `E8` / `62` hộp `r1_L3_T` ≤ 50 m (**`9,68%`**) | `<= 4,84%` | `0` lỗi `E8` / `59` hộp `r2_L3_T` ≤ 50 m (**`0,00%`**; K1 Hùng chỉ bắt `1 E2 #5429` nguồn `PL`) | **100%** |
 | Huong | `4` lỗi K1 bỏ lọt / `63` hộp `r1_L3_K1` (**`0,63 lỗi/10 hộp`**) & `1 E5` nặng trên `L4` | `<= 0,30 lỗi/10 hộp` & `0 E5` nặng | `0` lỗi K1 bỏ lọt / `55` hộp `r2_L2_K1` (**`0,00 lỗi/10 hộp`**)\* & **`0 E5` nặng** trên `r2_L4_T` (82 hộp) | **100%** |
 | Hung | `24` lỗi K1 bỏ lọt / `85` hộp `r1_L4_K1` (**`2,82 lỗi/10 hộp`**); `r1_L5_T` có `6 cờ E2` (`5` hộp ego) / `75` hộp | `<= 1,00 lỗi/10 hộp` & `<= 2 cờ E2, 0 hộp ego` | `0` lỗi K1 bỏ lọt / `59` hộp `r2_L3_K1` (**`0,00 lỗi/10 hộp`**); `r2_L5_T` (`68` hộp) có **`1 cờ E2` FP (`#3266`), `0` hộp ego, `0` cờ `E8`** | **100%** |
 
-- **Trung bình mức đạt tính theo công thức Rubric trên 5 thành viên:** **`100%`** (`1,00`), tương ứng **`7,0/7,0` điểm** theo công thức `7 × TB(achievement_i)`.
+- **Trung bình mức đạt của nhóm:** chưa chốt. Quang tính 0 theo rubric vì thiếu số liệu so sánh; các thành viên còn lại cần đối chiếu báo cáo cá nhân và phạm vi kiểm trước khi tổng hợp. Nếu giữ nguyên mức 100% đang ghi của bốn người còn lại thì trung bình chỉ là 80%, tương ứng 5,6/7 điểm; đây là phép tính có điều kiện, chưa phải điểm được xác nhận.
 - **Lưu ý minh bạch phương pháp (\*):** Các lượt `L1 K1/K2`, `L2 K1/K2`, `L5 K2` được thành viên xác nhận giữ nguyên bản bàn giao mà không mở lại kiểm trực quan toàn phần bằng mắt (đã ghi rõ giới hạn trong `dung_r2_review.md`, `member_report_Quang_v1.md`, `r2_L3_T_handoff.md`). Các lát có kiểm độc lập trực tiếp trên LiDAR ở Vòng 2 là **`L5 T`** (Hùng giảm cờ `checks.py` từ `20 → 2` FP, xóa `5/5` hộp ego, bật `12` `occluded`, sửa `#3298`), **`L3 T → K1 → K2`** (Trại sửa 21 trường, giảm `E8` từ `9,68% → 0%`; Hùng bắt & sửa `E2 #5429`; Hương xác nhận `0` lỗi bỏ lọt), và **`L4 K2`** (Hùng xử lý triệt để `7/7` lỗi thật, đưa cờ `checks.py` từ `8 → 0`).
 
 ## Ghi chú thay đổi vai trò, số hộp và quy tắc giữa hai vòng
@@ -54,7 +54,7 @@ Công thức chuẩn theo `RUBRIC.md`: `Mức đạt_i = clip((R2 - R1) / (Mục
 
 1. Tổng số lỗi ghi nhận trong audit giảm **88,1%**, từ **67 dòng** (Vòng 1: `19` nguồn `T`, `48` nguồn `PL`, `45` tồn sau K1, `5` lỗi nặng `E1`/`E5 ≤ 30 m`) xuống **8 dòng** (Vòng 2: `1` nguồn `T`, `7` nguồn `PL`, `7` tồn sau K1, **`0` lỗi nặng**).
 2. Tác động trực tiếp của cổng QC `ket-qua/checks.py`: ở Vòng 2, **7/8 dòng lỗi audit (`87,5%`)** đã được script gắn cờ sẵn (`co_bi_script_co = co`) giúp K2 Hùng xử lý sạch `8 → 0` cờ trên `r2_L4_K2.csv` (81 hộp), đồng thời trên `L5` cổng QC giúp giảm từ **20 cờ xuống 2 cờ FP** (`-90,0%`), xóa **5/5 hộp ego**.
-3. Toàn bộ 5 thành viên đều đạt mục tiêu chỉ số khóa từ Vòng 1 (trung bình `100%` trên 5 chỉ số khóa, không có ca gây thêm lỗi `nguon_loi = K1` và không thay đổi quy tắc ngoài 3 CR đã duyệt).
+3. Chưa đủ căn cứ kết luận cả 5 thành viên đạt 100% mục tiêu. Riêng Quang chưa xác định được tỷ lệ E8 vòng 2, nên mức đạt theo rubric là 0 do thiếu số liệu so sánh. Nguồn xác nhận và phạm vi kiểm tại `xac-nhan-ban-giao-Quang.md`; Hùng tổng hợp lại điểm sau khi đối chiếu báo cáo cá nhân.
 
 ## Lưu ý
 

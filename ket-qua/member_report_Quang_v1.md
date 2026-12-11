@@ -30,10 +30,16 @@ File đối chiếu: `qc_handoff/r2_L5_K1/r2_L5_K1_gate.json`, bảng flags/reso
 
 Vòng 1, K2 ghi thêm 8 ca E8 sau Quang K1 L1: **8/97 = 8,25%** trong 50 m. Mục tiêu đề xuất là giảm một nửa tỷ lệ, xuống khoảng 4,12%. Hành động là đối chiếu camera khi xác định che khuất, kiểm cả trường hợp bật/tắt sai và lưu bằng chứng trước khi chuyền. Mục tiêu ở trạng thái đề xuất; hồ sơ chưa có mốc chốt trước vòng 2.
 
-Chưa có audit K2 L5 vòng 2 tương ứng để đo lại cùng chỉ số. Tỷ lệ lỗi E8 vòng 2, precision, recall và mức cải thiện đo được để `null`. Theo mục “Cách tính 7 điểm cải thiện” trong `RUBRIC.md`, trường hợp thiếu số liệu so sánh được có **tỷ lệ đạt mục tiêu bằng 0**. Số lỗi vòng 2 vẫn chưa xác định.
+Audit vòng 2 hiện có 8 dòng, đều thuộc L3/L4; L5 chưa có lỗi E8 được xác nhận hoặc bằng chứng kiểm K2 đầy đủ để đo lại cùng chỉ số. Tỷ lệ lỗi E8 vòng 2, precision, recall và mức cải thiện đo được để `null`. Theo mục “Cách tính 7 điểm cải thiện” trong `RUBRIC.md`, trường hợp thiếu số liệu so sánh được có **tỷ lệ đạt mục tiêu bằng 0**. Số lỗi vòng 2 vẫn chưa xác định.
 
 Số QC tự động bổ sung: K1 L1 vòng 1 có 26 cờ/97 hộp (26,80 cờ/100 hộp); K1 L5 vòng 2 có 2 cờ/68 hộp (2,94 cờ/100 hộp). Hai lượt khác phần việc và đây là cờ theo luật, không phải số lỗi người kiểm xác nhận. Không dùng hai số này thay chỉ số E8 hoặc kết luận đạt mục tiêu.
 
 ## Phạm vi hoàn thành
 
 Đã chuẩn bị đủ snapshot cá nhân, audit riêng 14 dòng, hồ sơ guideline và báo cáo bàn giao. Có `snapshots/r0_L2.csv` do Quang cung cấp; thông tin nguồn giữ tại `r0_L2_status.md`. Dũng K2 tiếp nhận hai cờ L5 còn cần phân xử. QC5, Gold, số đo audit vòng 2 và trình bày cuối cần hồ sơ chung của nhóm.
+
+## Xác nhận hai lượt bàn giao
+
+Đối chiếu main df8873f ngày 11/12/2026: K2 L1 có 98 hộp (97 hộp trong 50 m), giữ nguyên K1; K1 L5 có 68 hộp, giữ nguyên T và trùng dữ liệu K2 đã nhận. Số hộp, frame và SHA256 từng bản tại `quang_handoff_confirmation.json`. Trạng thái và phạm vi kiểm được tổng hợp trong `xac-nhan-ban-giao-Quang.md`.
+
+Đã rà kết luận 100%: chưa đủ bằng chứng xác nhận mức này. Tỷ lệ E8 vòng 2 để null; tỷ lệ đạt theo rubric là 0 do thiếu số liệu so sánh đầy đủ.

@@ -1,0 +1,91 @@
+{
+  "member": "Quang",
+  "checked_on": "2026-12-11",
+  "sources_main": "df8873f",
+  "snapshots": {
+    "L1": {
+      "K1": {
+        "file": "r2_L1_K1.csv",
+        "rows": 98,
+        "within_50m": 97,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
+      },
+      "K2": {
+        "file": "r2_L1_K2.csv",
+        "rows": 98,
+        "within_50m": 97,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
+      },
+      "same_records": true
+    },
+    "L5": {
+      "T": {
+        "file": "r2_L5_T.csv",
+        "rows": 68,
+        "within_50m": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517"
+      },
+      "K1": {
+        "file": "r2_L5_K1.csv",
+        "rows": 68,
+        "within_50m": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517"
+      },
+      "K2": {
+        "file": "r2_L5_K2.csv",
+        "rows": 68,
+        "within_50m": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "45f59fe080b62aae940fefb6d1d52cdc8ae70d17438431fc7ea960b0d4290ad2"
+      },
+      "same_records": true
+    }
+  },
+  "audit_r2_rows": 8,
+  "confirmed_error_rows_by_Quang": 0,
+  "L1_K2_disposition": "unchanged; no full independent visual-review evidence in handoff",
+  "L5_K1_disposition": "unchanged; E2/E3 #3266 retained with reasons; E8 candidate unconfirmed",
+  "full_independent_review_complete": false,
+  "actual_R2_E8_rate": null,
+  "achievement_fraction_for_rubric": 0,
+  "achievement_100_percent_supported": false
+}

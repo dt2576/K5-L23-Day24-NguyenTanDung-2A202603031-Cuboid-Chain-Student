@@ -21,3 +21,9 @@ Bản tổng hợp đã có 9 E5 của L2 K2 do Hương ghi: 3 nặng, 6 chính,
 Dũng K2 phân xử hai cờ E2/E3 trên s05f05 #3266. Cổng K1 đã ở trạng thái ready_to_handoff vì hai cờ có lý do giữ; hình học chưa thay đổi. Chi tiết trong `quang_L5_r2_review.md`.
 
 Chưa có audit vòng 2 cùng chỉ số để đo cải thiện. Báo cáo giữ số đo chưa có ở null và tính tỷ lệ đạt mục tiêu bằng 0 theo RUBRIC.md. QC5, Gold và trình bày cuối theo hồ sơ chung của nhóm.
+
+## Đối chiếu checklist ngày 11/12/2026
+
+- Đã đối chiếu bản bàn giao K2 L1 (98 hộp, 97 trong 50 m) và K1 L5 (68 hộp), giữ nguyên snapshot.
+- Đã rà kết luận đạt 100%: chưa đủ số liệu xác nhận; báo cáo cá nhân và dòng Quang trong báo cáo nhóm thống nhất mức 0 theo rubric do thiếu số liệu so sánh.
+- File xác nhận: `xac-nhan-ban-giao-Quang.md`; số liệu và hash: `quang_handoff_confirmation.json`. Phần kiểm trực quan đầy đủ và phân xử cờ vẫn theo trạng thái trong biên bản.

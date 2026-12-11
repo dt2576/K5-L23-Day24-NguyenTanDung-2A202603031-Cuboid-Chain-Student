@@ -20,3 +20,9 @@ Nguồn chính thức: main 3c4502c, audit được Hùng bổ sung ở f44e1a2,
 - L2 K1: 0 dòng lỗi là phù hợp với xác nhận Trại không phát hiện lỗi; biên bản tại review_notes_r1.md.
 - L2 K2: có 9 dòng E5, người kiểm Huong, lượt 3; gồm 3 nặng và 6 chính, đều da_sua=co. Các frame/ID khớp 9 hộp bổ sung.
 - Không cộng lại bảng đo thử hoặc các file cá nhân vào bản 67 dòng nếu các ca đã có, tránh đếm hai lần.
+
+## Đối chiếu checklist ngày 11/12/2026
+
+- Đã đối chiếu bản bàn giao K2 L1 (98 hộp, 97 trong 50 m) và K1 L5 (68 hộp), giữ nguyên snapshot.
+- Đã rà kết luận đạt 100%: chưa đủ số liệu xác nhận; báo cáo cá nhân và dòng Quang trong báo cáo nhóm thống nhất mức 0 theo rubric do thiếu số liệu so sánh.
+- File xác nhận: `xac-nhan-ban-giao-Quang.md`; số liệu và hash: `quang_handoff_confirmation.json`. Phần kiểm trực quan đầy đủ và phân xử cờ vẫn theo trạng thái trong biên bản.
