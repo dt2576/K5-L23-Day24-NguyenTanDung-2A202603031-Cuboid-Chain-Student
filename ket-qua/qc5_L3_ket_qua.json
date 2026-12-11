@@ -1,0 +1,21 @@
+{
+  "status": "official_member_confirmed",
+  "member": "Quang",
+  "confirmed_on": "2026-12-11",
+  "confirmation_source": "Quang directly confirmed having checked and instructed finalizing the current results.",
+  "source_snapshot": "snapshots/r2_L3_K2.csv",
+  "source_snapshot_sha256": "8beb1cb6aaab154de87ae1b38f76468df2c63ad2fa13cfbb838fec6b9b15bf64",
+  "guideline": "v1",
+  "coverage": "all 59 L3 cuboids within 50m, all 6 L3 frames",
+  "cuboids_checked": 59,
+  "cuboids_correct": 59,
+  "cuboids_incorrect": 0,
+  "scanned_frames": 6,
+  "missing_objects_reported": 0,
+  "pending_cases_reported_by_reviewer": 0,
+  "adjudicator_assigned": "Huong",
+  "adjudication_performed": null,
+  "evidence_basis": "reviewer_confirmation",
+  "independently_reperformed_by_assistant": false,
+  "group_release_decision": null
+}
