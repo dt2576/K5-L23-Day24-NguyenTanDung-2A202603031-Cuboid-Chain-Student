@@ -3,4 +3,4 @@ L1,s01f15,s01f15-00,chua_quet,,,,,,,Hung,Huong,Chua nop phieu quet.
 L2,s02f45,s02f45-00,chua_quet,,,,,,,Dung,Hung,"Chua nop phieu quet. Ban nhap qc5-frames_L2_working.csv (so bo, chua_xac_minh) khong tinh."
 L3,s03f25,s03f25-00,khong_phat_hien,,,,,,Quang xac nhan da quet frame va khong phat hien E5 ngay 11/12/2026.,Quang,Dung,"Quang quet ca 6 frame L3, khong phat hien E5; chi s03f25 thuoc danh sach quet da chot. Chuan hoa tu qc5-frames_L3.csv (finding_id, nguoi_phan_xu)."
 L4,s04f45,s04f45-00,chua_quet,,,,,,,Trai,Quang,Chua nop phieu quet.
-L5,s05f55,s05f55-00,chua_quet,,,,,,,Huong,Trai,Chua nop phieu quet.
+L5,s05f55,s05f55-00,khong_phat_hien,,,,,,"Huong quet vong 50 m tren CVAT task 47, khong thay vat thieu hop (xac nhan 11/12/2026)",Huong,Trai,

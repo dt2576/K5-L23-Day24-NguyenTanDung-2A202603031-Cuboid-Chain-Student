@@ -2,7 +2,7 @@
 
 **Quyết định: Hold** — Sửa số liệu hoặc nhật ký rồi kiểm lại.
 
-> Chỉ phần việc L3 đã được người kiểm xác minh (Quang, 12/12 hộp đạt, frame s03f25 không phát hiện E5). L1, L2, L4, L5 chưa nộp phiếu kiểm: 18 hộp được agent ghi **nghi ngờ chưa xác minh** (`ambiguous_pending=yes`) dựa trên cờ `checks.py`, cờ `occluded` và kích thước ngoài Bảng 4.3; 30 hộp chưa có nhận xét. Không ô `ma_loi`/`muc` nào do agent điền. Nhóm gặp vướng kỹ thuật (task CVAT nằm trên máy riêng của từng người) nên chưa kiểm xong trong buổi.
+> Đã xác minh 24/60 hộp (L3, L5) và 2/5 frame quét. L3: Quang, 12/12 đạt, s03f25 không phát hiện E5. L5: Huong kiểm trên task CVAT 47, có 3 lỗi chính và 2 lỗi nhẹ, s05f55 không phát hiện E5. Chưa có phiếu kiểm hợp lệ: L1, L2, L4; 13 hộp ở các lô này chỉ có **nghi ngờ chưa xác minh** do agent ghi (`ambiguous_pending=yes`) từ cờ `checks.py`, cờ `occluded` và Bảng 4.3. Agent không điền ô `ma_loi`/`muc` nào. Nhóm gặp vướng kỹ thuật (task CVAT nằm trên máy riêng của từng người) nên chưa kiểm xong trong buổi.
 
 ## Lô đã khóa
 | Mục | Giá trị |
@@ -19,21 +19,30 @@
 | Chỉ số | Số |
 |---|---|
 | Cuboid duy nhất trong mẫu | 60 |
-| Đã xác minh | 12 (L3) |
-| Lỗi nặng / chính / nhẹ (đã xác minh) | 0 / 0 / 0 |
-| Tỷ lệ lỗi chính (Wilson 95%) | Tạm tính trên 12 hộp đã xác minh: 0/12 = 0.0% (0–24.3%). Chưa đại diện cho lô. |
-| Chờ phân xử (nghi ngờ chưa xác minh) | 18 |
-| Chưa có `muc` | 48 |
+| Đã xác minh | 24 (L1 0, L2 0, L3 12, L4 0, L5 12) |
+| Lỗi nặng / chính / nhẹ (đã xác minh) | 0 / 3 / 2 |
+| Tỷ lệ lỗi chính (Wilson 95%) | Trên 24 hộp đã xác minh: 3/24 = 12.5% (4.3–31.0%). Nếu 36 hộp còn lại không có lỗi chính: 3/60 = 5.0% (1.7–13.7%) |
+| Chờ phân xử (nghi ngờ chưa xác minh) | 13 |
+| Chưa có `muc` | 36 |
 | Ít nhất mỗi phần việc | 12 (cả 5 phần việc) |
 | Trong frame bẫy | 14 |
 | Truck/Bus, dải >30–50 m | 3 / 20 |
 
-Phân bổ mẫu: L1 12, L2 12, L3 12, L4 12, L5 12. Đã xác minh: L1 0, L2 0, L3 12, L4 0, L5 0. Chờ phân xử: L1 7, L2 2, L3 0, L4 4, L5 5.
+**Ngưỡng 5%:** luật Rework khi `20 × majorBoxes > boxes`. Hiện 20 × 3 = 60 so với 60: chưa vượt. Chỉ cần thêm 1 lỗi chính được xác minh ở L1, L2 hoặc L4 là lô thành **Rework**. Ranh giới 5% là quy ước, khoảng tin cậy còn rộng.
 
 SEED: `42` (nhóm tự đặt 11/12/2026; chưa nhận SEED từ Coach). Một `random.Random(42)` dùng chung: frame bẫy 1 frame/phần việc (`rng.choice`, L1→L5): s01f55, s02f05, s03f05, s04f55, s05f25 — **nhóm tự sinh, không phải frame khó do Coach chỉ định**; rồi bốc bẫy (6) → Truck/Bus (≥1) → dải 30–50 m (≥1) → mỗi phần việc lên 12 → bù tổng ≥ 60. Chạy lại cho kết quả giống hệt.
 
-### Hộp nghi ngờ cần người kiểm xác minh trên CVAT
-Ưu tiên **QC-015** (Pedestrian 1,16 × 1,00 × 2,20 m, có cờ `R_DAY`): nếu xác minh là E4 Pedestrian/Cyclist thì là lỗi nặng → Rework. Sau đó QC-059 (yaw) và QC-060 (Bus ngoài khoảng), là các ca có thể thành lỗi chính.
+### Lỗi đã xác minh
+| qc_id | Phần việc, frame | Lớp | dist_m | Mã | Mức | Rule ID | Ghi nhận |
+|---|---|---|---|---|---|---|---|
+| QC-050 | L5 s05f05 | Car | 23.54 | E8 | nhe | R-NHOM-01 | occ=1 nhung khong bi che |
+| QC-052 | L5 s05f15 | Car | 20.26 | E8 | nhe | R-NHOM-01 | occ=1 nhung khong bi che |
+| QC-056 | L5 s05f25 | Car | 46.67 | E3 | chinh | R-NHOM-06 | l=3.75 m duoi khoang Car; kem E8 (occ=1 sai) |
+| QC-059 | L5 s05f45 | Car | 40.91 | E1 | chinh | R-NHOM-03 | yaw 211.4 do, lech ~60 do so voi huong di chuyen |
+| QC-060 | L5 s05f45 | Bus | 36.58 | E4 | chinh | R-NHOM-05 | gan Bus sai lop (Bus <-> Truck/minibus); kich thuoc 9.84 x 2.30 m |
+
+### Hộp nghi ngờ chưa xác minh
+Ưu tiên **QC-015** (Pedestrian 1,16 × 1,00 × 2,20 m, có cờ `R_DAY`): nếu xác minh là E4 Pedestrian/Cyclist thì là lỗi nặng → Rework.
 
 | qc_id | Phần việc, frame | Lớp | dist_m | Nghi ngờ (chưa xác minh) |
 |---|---|---|---|---|
@@ -50,19 +59,16 @@ SEED: `42` (nhóm tự đặt 11/12/2026; chưa nhận SEED từ Coach). Một `
 | QC-044 | L4 s04f25 | Car | 46.92 | E8 (occ=1 trong snapshot, CVAT khong hien co nay) [R-NHOM-01] |
 | QC-045 | L4 s04f25 | Pedestrian | 24.41 | E3 (l=0.90 ngoai 0.3-0.9 theo Bang 4.3) [R-NHOM-06] |
 | QC-047 | L4 s04f45 | Car | 47.64 | E8 (occ=1 trong snapshot, CVAT khong hien co nay) [R-NHOM-01] |
-| QC-050 | L5 s05f05 | Car | 23.54 | E8 (occ=1 trong snapshot; CVAT khong hien co nay) - can xac nhan vat che tren camera/LiDAR [R-NHOM-01] |
-| QC-052 | L5 s05f15 | Car | 20.26 | E8 (occ=1 trong snapshot; CVAT khong hien co nay) - can xac nhan vat che tren camera/LiDAR [R-NHOM-01] |
-| QC-056 | L5 s05f25 | Car | 46.67 | E8 (occ=1) va E3 (l=3.75 m < 3.8 m, can duoi Car Bang 4.3; o 46.7 m diem thua) [R-NHOM-01/R-NHOM-06] |
-| QC-059 | L5 s05f45 | Car | 40.91 | E1 (yaw 211.4 do, lech ~60 do so voi huong lan ~270 do; co the xe dang re) - doi chieu camera [R-NHOM-03] |
-| QC-060 | L5 s05f45 | Bus | 36.58 | E3 (Bus l=9.84 m < 10.0, w=2.30 m < 2.5 ngoai Bang 4.3) hoac E4 (minibus/Truck?); yaw 193.2 do can xem [R-NHOM-05/R-NHOM-06] |
 
 Kích thước ngoài Bảng 4.3 chỉ là gợi ý: guideline v1 (R-NHOM-06) ghi bảng này để tham chiếu, và vài hộp chỉ lệch ở mức làm tròn (QC-001 h 1,39 m; QC-045 l 0,90 m).
+
+Phiếu sơ bộ L4 của Trai (`qc5_L4.csv`, 10 hộp, seed 20261211, hash snapshot `dcfd4032cc4b` khác bản khóa `3ca9508611ef`, `muc` trống, trạng thái `SOAT_SO_BO_CHO_HUONG_CHOT`) không được gộp vì không kiểm trên bộ v1 đã khóa và không theo mẫu đã bốc.
 
 ## Quét frame (`qc5-frames.csv`)
 | Chỉ số | Số |
 |---|---|
-| Frame trong danh sách / đã quét | 5 / 1 |
-| Frame có E5 xác minh / frame đã quét | 0 / 1 |
+| Frame trong danh sách / đã quét | 5 / 2 |
+| Frame có E5 xác minh / frame đã quét | 0 / 2 |
 | E5 nặng (≤30 m) / E5 chính (>30–50 m) | 0 / 0 |
 | Phát hiện chờ phân xử | 0 |
 
@@ -71,25 +77,24 @@ Danh sách quét chốt trước khi quét (mỗi phần việc lấy frame ít 
 - L2 s02f45 (6 hộp trong phạm vi) – kiểm: Dung, phân xử: Hung – `chua_quet`
 - L3 s03f25 (5 hộp trong phạm vi) – kiểm: Quang, phân xử: Dung – `khong_phat_hien`
 - L4 s04f45 (8 hộp trong phạm vi) – kiểm: Trai, phân xử: Quang – `chua_quet`
-- L5 s05f55 (2 hộp trong phạm vi) – kiểm: Huong, phân xử: Trai – `chua_quet`
+- L5 s05f55 (2 hộp trong phạm vi) – kiểm: Huong, phân xử: Trai – `khong_phat_hien`
 
 Quang quét cả 6 frame của L3 và không phát hiện E5; chỉ s03f25 được tính. Bản nháp `qc5-frames_L2_working.csv` (sơ bộ, `chua_xac_minh`) không được tính.
 
 ## Căn cứ
-Áp luật mục 8.5 theo thứ tự với `scope = yes`, `boxes = 60`, `severeBoxes = 0`, `pendingBoxes = 18`, `planned = 5`, `scanned = 1`, `severeE5 = 0`, `logs = no`:
+Áp luật mục 8.5 theo thứ tự với `scope = yes`, `boxes = 60`, `severeBoxes = 0`, `majorBoxes = 3`, `pendingBoxes = 13`, `planned = 5`, `scanned = 2`, `severeE5 = 0`, `logs = no`:
 1. Phạm vi: đạt.
 2. Lỗi nặng đã xác minh: 0 hộp, 0 E5 → chưa kích hoạt Rework.
-3. **Số liệu/nhật ký: không đạt** — 48 dòng `qc5.csv` chưa có `muc` và 4 frame còn `chua_quet` → **Hold**.
+3. **Số liệu/nhật ký: không đạt** — 36 dòng `qc5.csv` chưa có `muc` và 3 frame còn `chua_quet` → **Hold**.
 
-Hạn ngạch mẫu đã đạt (60 ≥ 60; 12 ≥ 10 mỗi phần việc; 14 ≥ 6 ở frame bẫy; có Truck/Bus và dải xa). Kể cả khi nhật ký đủ, 18 ca chờ phân xử vẫn giữ Hold. `decide()` trong `docs/qc5.html` (chạy bằng node) cho cùng kết quả với cùng bộ số.
+Hạn ngạch mẫu đã đạt (60 ≥ 60; 12 ≥ 10 mỗi phần việc; 14 ≥ 6 ở frame bẫy; có Truck/Bus và dải xa). Kể cả khi nhật ký đủ, 13 ca chờ phân xử vẫn giữ Hold. `decide()` trong `docs/qc5.html` (chạy bằng node) cho cùng kết quả với cùng bộ số.
 
 ## Việc tiếp theo
-- L1 – Hung kiểm (Huong phân xử): tạo task, xác minh 12 hộp (7 nghi ngờ), quét s01f15.
+- L1 – Hung kiểm (Huong phân xử): tạo task từ `r2_L1_K2.csv`, xác minh 12 hộp (7 nghi ngờ), quét s01f15.
 - L2 – Dung kiểm (Hung phân xử): xác minh 12 hộp, **ưu tiên QC-015**, quét s02f45.
-- L4 – Trai kiểm (Quang phân xử): xác minh 12 hộp (4 nghi ngờ), quét s04f45.
-- L5 – Huong kiểm (Trai phân xử) trên task 47: xác minh 12 hộp (5 nghi ngờ), quét s05f55.
+- L4 – Trai kiểm (Quang phân xử): kiểm lại trên đúng `r2_L4_K2.csv` (SHA256 `3ca95086…`) và 12 hộp QC-037…QC-048 trong `qc5-giao-viec/phieu/qc5_L4.csv`, quét s04f45.
+- L5 – đã xác minh. Nếu lô ra Rework: sửa QC-056 (E3), QC-059 (E1), QC-060 (E4), QC-050 và QC-052 (E8) trên task L5 của tác giả (Hung).
 - L3 – Dung (phân xử) nên xem lại vài hộp vì 12/12 cùng một ghi chú, không có bằng chứng theo hộp.
 - Nhóm xin Coach danh sách frame khó và đơn A/B; nếu khác thì rút mẫu lại trước khi kiểm.
-- Hướng dẫn và phiếu từng lô: `qc5-giao-viec/README.md`; gộp lại bằng `qc5-giao-viec/merge.py`.
 
-**Người ký (QA lead):** Huong (Hoàng Thu Hương, phụ trách nghiệm thu QC5 theo TEAM.md) — chưa ký xác nhận · bản 11/12/2026 10:50 (UTC+7)
+**Người ký (QA lead):** Huong (Hoàng Thu Hương, phụ trách nghiệm thu QC5 theo TEAM.md) — chưa ký xác nhận · bản 11/12/2026 11:10 (UTC+7)
