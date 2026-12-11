@@ -72,7 +72,7 @@
           "s05f55"
         ],
         "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
-        "basis": "Unchanged copy of actual R2 T; 2 flags on #3266 inspected with camera/LiDAR and retained pending adjudication; not a full visual review."
+        "basis": "Unchanged actual R2 T; E2/E3 #3266 retained with evidence; Quang decided to close personal handoff without further adjudication; not a full visual review."
       },
       "next_reviewer": "Dung",
       "input_source": "origin/feat/hung-r2-L5-T @ 547d4d6",
@@ -81,11 +81,11 @@
         "cuboids": 68,
         "flags": 2,
         "flagged_box": "s05f05 #3266",
-        "E2_E3_status": "pending adjudication; geometry retained",
+        "E2_E3_status": "retained by final Quang decision; not confirmed false positives",
         "E8_candidate": "not confirmed",
         "path": "quang_L5_r2_qc_review.csv",
         "gate": "qc_handoff/r2_L5_K1/r2_L5_K1_gate.json",
-        "handoff_status": "ready_to_handoff_with_retained_flags; Dung K2 adjudication pending"
+        "handoff_status": "closed_with_documented_retained_flags_by_Quang"
       }
     },
     "L1_K2": {
@@ -172,5 +172,7 @@
     "L5_K1_file_confirmed": true,
     "full_independent_review_complete": false,
     "achievement_100_percent_supported": false
-  }
+  },
+  "personal_handoff_closed_by_member": true,
+  "final_decision": "quang_final_decision.json"
 }

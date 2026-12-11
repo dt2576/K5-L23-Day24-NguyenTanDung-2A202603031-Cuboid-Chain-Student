@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "decided_by": "Quang",
+  "instruction": "không cần chờ phân xử, cứ chốt luôn cho mình",
+  "disposition": "retain unchanged; close personal K1 handoff with documented flags",
+  "frame": "s05f05",
+  "box_id": "3266",
+  "retained_flags": [
+    "E2",
+    "E3"
+  ],
+  "geometry_edited": false,
+  "occluded_edited": false,
+  "flags_confirmed_false_positive": false,
+  "independent_full_visual_review_complete": false,
+  "achievement_100_percent_supported": false
+}

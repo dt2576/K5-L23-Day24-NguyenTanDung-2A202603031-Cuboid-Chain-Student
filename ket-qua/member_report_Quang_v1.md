@@ -20,7 +20,7 @@ Nhóm thống nhất dùng **guideline v1** theo xác nhận Quang. Hồ sơ g�
 
 Đã chạy công cụ QC của nhóm trên đúng `r2_L5_K1.csv`, dữ liệu LiDAR 6 frame, profile conservative, phạm vi 50 m và guideline v1. Có **2 cờ E2/E3 trên s05f05 #3266**, trong 68 hộp.
 
-Đã xem vùng chiếu cam05/cam06 và điểm LiDAR lân cận. Cây che và xe phía sau khiến chưa đủ căn cứ xác định mặt đường và biên vật. Giữ hình học với lý do riêng cho từng cờ, bàn giao Dũng K2 phân xử. Ứng viên E8 chưa xác nhận nên chưa đổi thuộc tính hoặc thêm lỗi audit.
+Đã xem vùng chiếu cam05/cam06 và điểm LiDAR lân cận. Cây che và xe phía sau khiến chưa đủ căn cứ xác định mặt đường và biên vật. Quang quyết định chốt giữ nguyên hình học, kèm lý do cho từng cờ. Ứng viên E8 chưa xác nhận nên chưa đổi thuộc tính hoặc thêm lỗi audit.
 
 Kết quả cổng: `ready_to_handoff`, 2 cờ giữ có lý do, 0 cờ thiếu cách xử lý. Trạng thái này xác nhận hồ sơ cờ đã đủ để bàn giao. Chưa phải kết luận mọi hộp đúng hoặc đã nghiệm thu.
 
@@ -36,7 +36,7 @@ Số QC tự động bổ sung: K1 L1 vòng 1 có 26 cờ/97 hộp (26,80 cờ/1
 
 ## Phạm vi hoàn thành
 
-Đã chuẩn bị đủ snapshot cá nhân, audit riêng 14 dòng, hồ sơ guideline và báo cáo bàn giao. Có `snapshots/r0_L2.csv` do Quang cung cấp; thông tin nguồn giữ tại `r0_L2_status.md`. Dũng K2 tiếp nhận hai cờ L5 còn cần phân xử. QC5, Gold, số đo audit vòng 2 và trình bày cuối cần hồ sơ chung của nhóm.
+Đã chuẩn bị đủ snapshot cá nhân, audit riêng 14 dòng, hồ sơ guideline và báo cáo bàn giao. Có `snapshots/r0_L2.csv` do Quang cung cấp; thông tin nguồn giữ tại `r0_L2_status.md`. Quang đã chốt giữ nguyên L5 với hai cờ có giải trình. QC5, Gold, số đo audit vòng 2 và trình bày cuối cần hồ sơ chung của nhóm.
 
 ## Xác nhận hai lượt bàn giao
 

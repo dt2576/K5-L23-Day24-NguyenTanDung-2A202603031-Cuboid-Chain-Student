@@ -4,7 +4,7 @@ Ngày bàn giao: 11/12/2026. Guideline dùng chung: v1.
 
 ## File gửi Hùng
 
-`audit_log_r2_Quang.csv` có đủ 14 cột theo mẫu, hiện có 0 dòng lỗi đã xác nhận. Các cờ chưa phân xử được theo dõi riêng dưới đây. Số lỗi thực tế chưa xác định; việc kiểm trực quan toàn bộ hộp chưa có đầy đủ bằng chứng trong hồ sơ.
+`audit_log_r2_Quang.csv` có đủ 14 cột theo mẫu, hiện có 0 dòng lỗi đã xác nhận. Hai cờ E2/E3 được chốt giữ nguyên theo quyết định Quang và lưu giải trình dưới đây. Số lỗi thực tế chưa xác định; việc kiểm trực quan toàn bộ hộp chưa có đầy đủ bằng chứng trong hồ sơ.
 
 | Lượt | Đầu vào | Bản bàn giao | Kết quả và phạm vi kiểm |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Ngày bàn giao: 11/12/2026. Guideline dùng chung: v1.
 
 - **E2/E3, L5 s05f05 #3266:** giữ hình học do chưa xác định được mặt đường và biên vật trong vùng cây che. Giải trình từng cờ tại `qc_handoff/r2_L5_K1/r2_L5_K1_resolutions.csv`. Cổng K1 là `ready_to_handoff` với hai cờ giữ có lý do.
 - **Ứng viên E8, cùng hộp:** cần xác minh liên hệ hộp với xe bị che trên camera. Thuộc tính giữ nguyên, chưa ghi thành lỗi audit.
-- **L5 K2:** main d0d60c0 đã có `r2_L5_K2.csv`, 68 hộp. Dũng ghi nhận giữ nguyên; hồ sơ chưa có xác minh trực quan độc lập để phân xử hai cờ.
+- **L5 K2:** main d0d60c0 đã có `r2_L5_K2.csv`, 68 hộp. Dũng ghi nhận giữ nguyên; Quang quyết định đóng bàn giao K1 với hai cờ giữ nguyên; hồ sơ chưa có xác minh trực quan độc lập để kết luận cờ báo nhầm.
 
 Chi tiết quan sát tại `quang_L5_r2_review.md` và `quang_L5_r2_qc_review.csv`.
 
