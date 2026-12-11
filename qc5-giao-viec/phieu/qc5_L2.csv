@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-013,L2,s02f05,4960,Car,9.31,±5%,,,,no,nhom_mau=phan_viec
+QC-014,L2,s02f05,4971,Car,28.86,±5%,,,,no,nhom_mau=bay; script: R_OCCLUDED(E8)
+QC-015,L2,s02f05,5006,Pedestrian,29.69,±10%,,,,no,nhom_mau=phan_viec; script: R_DAY(E2)
+QC-016,L2,s02f15,4975,Car,4.24,±5%,,,,no,nhom_mau=phan_viec
+QC-017,L2,s02f15,4978,Car,18.25,±5%,,,,no,nhom_mau=phan_viec
+QC-018,L2,s02f25,4985,Car,22.51,±5%,,,,no,nhom_mau=phan_viec
+QC-019,L2,s02f25,5009,Car,45.28,±5%,,,,no,nhom_mau=phan_viec
+QC-020,L2,s02f35,4990,Car,39.64,±5%,,,,no,nhom_mau=phan_viec
+QC-021,L2,s02f35,4993,Car,27.13,±5%,,,,no,nhom_mau=phan_viec
+QC-022,L2,s02f45,4997,Car,33.90,±5%,,,,no,nhom_mau=phan_viec
+QC-023,L2,s02f45,5012,Pedestrian,31.10,±10%,,,,no,nhom_mau=phan_viec
+QC-024,L2,s02f45,5013,Pedestrian,32.44,±10%,,,,no,nhom_mau=phan_viec

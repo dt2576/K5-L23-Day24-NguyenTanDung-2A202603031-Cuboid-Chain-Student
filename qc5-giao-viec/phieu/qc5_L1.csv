@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-001,L1,s01f05,4635,Car,14.28,±5%,,,,no,nhom_mau=phan_viec; script: R_OCCLUDED(E8)
+QC-002,L1,s01f05,4648,Cyclist,32.11,±10%,,,,no,nhom_mau=phan_viec
+QC-003,L1,s01f05,4797,Truck,21.62,±5%,,,,no,nhom_mau=truck_bus; script: R_OCCLUDED(E8)
+QC-004,L1,s01f15,4799,Car,48.65,±5%,,,,no,nhom_mau=phan_viec
+QC-005,L1,s01f25,4682,Car,23.71,±5%,,,,no,nhom_mau=phan_viec
+QC-006,L1,s01f25,4684,Car,6.71,±5%,,,,no,nhom_mau=phan_viec
+QC-007,L1,s01f45,4735,Car,49.24,±5%,,,,no,nhom_mau=phan_viec
+QC-008,L1,s01f45,4743,Cyclist,12.84,±10%,,,,no,nhom_mau=phan_viec
+QC-009,L1,s01f45,4767,Pedestrian,21.58,±10%,,,,no,nhom_mau=phan_viec
+QC-010,L1,s01f55,4781,Cyclist,34.50,±10%,,,,no,nhom_mau=bay
+QC-011,L1,s01f55,4784,Cyclist,14.31,±10%,,,,no,nhom_mau=bay
+QC-012,L1,s01f55,4795,Cyclist,21.67,±10%,,,,no,nhom_mau=bay

@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-025,L3,s03f05,5429,Car,21.32,±5%,,,,no,nhom_mau=bay
+QC-026,L3,s03f05,5434,Truck,22.91,±5%,,,,no,nhom_mau=phan_viec
+QC-027,L3,s03f05,5435,Car,16.98,±5%,,,,no,nhom_mau=phan_viec
+QC-028,L3,s03f05,5438,Car,12.39,±5%,,,,no,nhom_mau=phan_viec
+QC-029,L3,s03f15,5442,Car,21.52,±5%,,,,no,nhom_mau=phan_viec
+QC-030,L3,s03f15,5446,Car,18.26,±5%,,,,no,nhom_mau=phan_viec
+QC-031,L3,s03f15,5450,Cyclist,22.23,±10%,,,,no,nhom_mau=phan_viec
+QC-032,L3,s03f15,5453,Cyclist,26.22,±10%,,,,no,nhom_mau=phan_viec
+QC-033,L3,s03f15,5456,Cyclist,39.62,±10%,,,,no,nhom_mau=phan_viec
+QC-034,L3,s03f45,5473,Car,21.81,±5%,,,,no,nhom_mau=phan_viec
+QC-035,L3,s03f55,5477,Cyclist,15.37,±10%,,,,no,nhom_mau=phan_viec
+QC-036,L3,s03f55,5484,Car,9.39,±5%,,,,no,nhom_mau=phan_viec

@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-049,L5,s05f05,3261,Car,3.41,±5%,,,,no,nhom_mau=phan_viec
+QC-050,L5,s05f05,3265,Car,23.54,±5%,,,,no,nhom_mau=phan_viec
+QC-051,L5,s05f05,3285,Car,33.41,±5%,,,,no,nhom_mau=phan_viec
+QC-052,L5,s05f15,3289,Car,20.26,±5%,,,,no,nhom_mau=phan_viec
+QC-053,L5,s05f15,3295,Car,16.89,±5%,,,,no,nhom_mau=phan_viec
+QC-054,L5,s05f25,3317,Car,28.09,±5%,,,,no,nhom_mau=bay
+QC-055,L5,s05f25,3328,Car,17.21,±5%,,,,no,nhom_mau=phan_viec
+QC-056,L5,s05f25,3340,Car,46.67,±5%,,,,no,nhom_mau=phan_viec
+QC-057,L5,s05f35,3349,Car,33.59,±5%,,,,no,nhom_mau=phan_viec
+QC-058,L5,s05f45,3390,Car,11.92,±5%,,,,no,nhom_mau=phan_viec
+QC-059,L5,s05f45,3398,Car,40.91,±5%,,,,no,nhom_mau=phan_viec
+QC-060,L5,s05f45,3401,Bus,36.58,±5%,,,,no,nhom_mau=phan_viec
