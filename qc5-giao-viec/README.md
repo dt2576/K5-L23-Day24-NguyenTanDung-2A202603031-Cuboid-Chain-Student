@@ -15,7 +15,8 @@ Mỗi người kiểm nhận đúng hai phiếu của phần việc mình: `phie
 ## Bước 0 · Chuẩn bị (một lần)
 
 ```sh
-git pull
+git fetch origin
+git switch qc5-T7              # nhánh có gói QC5 và phiếu tổng
 git switch -c qc5-Lx          # thay x bằng số phần việc
 ```
 

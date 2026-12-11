@@ -1,13 +1,13 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
 QC-049,L5,s05f05,3261,Car,3.41,±5%,,,,no,nhom_mau=phan_viec
-QC-050,L5,s05f05,3265,Car,23.54,±5%,,,,no,nhom_mau=phan_viec
+QC-050,L5,s05f05,3265,Car,23.54,±5%,,,,yes,nhom_mau=phan_viec; nghi_ngo: E8 (occ=1 trong snapshot; CVAT khong hien co nay) - can xac nhan vat che tren camera/LiDAR [R-NHOM-01] - CHUA XAC MINH
 QC-051,L5,s05f05,3285,Car,33.41,±5%,,,,no,nhom_mau=phan_viec
-QC-052,L5,s05f15,3289,Car,20.26,±5%,,,,no,nhom_mau=phan_viec
+QC-052,L5,s05f15,3289,Car,20.26,±5%,,,,yes,nhom_mau=phan_viec; nghi_ngo: E8 (occ=1 trong snapshot; CVAT khong hien co nay) - can xac nhan vat che tren camera/LiDAR [R-NHOM-01] - CHUA XAC MINH
 QC-053,L5,s05f15,3295,Car,16.89,±5%,,,,no,nhom_mau=phan_viec
 QC-054,L5,s05f25,3317,Car,28.09,±5%,,,,no,nhom_mau=bay
 QC-055,L5,s05f25,3328,Car,17.21,±5%,,,,no,nhom_mau=phan_viec
-QC-056,L5,s05f25,3340,Car,46.67,±5%,,,,no,nhom_mau=phan_viec
+QC-056,L5,s05f25,3340,Car,46.67,±5%,,,,yes,"nhom_mau=phan_viec; nghi_ngo: E8 (occ=1) va E3 (l=3.75 m < 3.8 m, can duoi Car Bang 4.3; o 46.7 m diem thua) [R-NHOM-01/R-NHOM-06] - CHUA XAC MINH"
 QC-057,L5,s05f35,3349,Car,33.59,±5%,,,,no,nhom_mau=phan_viec
 QC-058,L5,s05f45,3390,Car,11.92,±5%,,,,no,nhom_mau=phan_viec
-QC-059,L5,s05f45,3398,Car,40.91,±5%,,,,no,nhom_mau=phan_viec
-QC-060,L5,s05f45,3401,Bus,36.58,±5%,,,,no,nhom_mau=phan_viec
+QC-059,L5,s05f45,3398,Car,40.91,±5%,,,,yes,"nhom_mau=phan_viec; nghi_ngo: E1 (yaw 211.4 do, lech ~60 do so voi huong lan ~270 do; co the xe dang re) - doi chieu camera [R-NHOM-03] - CHUA XAC MINH"
+QC-060,L5,s05f45,3401,Bus,36.58,±5%,,,,yes,"nhom_mau=phan_viec; nghi_ngo: E3 (Bus l=9.84 m < 10.0, w=2.30 m < 2.5 ngoai Bang 4.3) hoac E4 (minibus/Truck?); yaw 193.2 do can xem [R-NHOM-05/R-NHOM-06] - CHUA XAC MINH"
