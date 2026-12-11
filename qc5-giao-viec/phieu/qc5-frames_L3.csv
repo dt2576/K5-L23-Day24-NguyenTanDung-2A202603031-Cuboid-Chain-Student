@@ -1,0 +1,2 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L3,s03f25,s03f25-00,khong_phat_hien,,,,,,Quang xac nhan da quet frame va khong phat hien E5 ngay 11/12/2026.,Quang,Dung,"Quang quet ca 6 frame L3, khong phat hien E5; chi s03f25 thuoc danh sach quet da chot. Chuan hoa tu qc5-frames_L3.csv (finding_id, nguoi_phan_xu)."

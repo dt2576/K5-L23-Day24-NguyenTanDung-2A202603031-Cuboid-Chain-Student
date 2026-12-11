@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-001,L1,s01f05,4635,Car,14.28,±5%,,,,yes,nhom_mau=phan_viec; script: R_OCCLUDED(E8); nghi_ngo: E8 (co script) [R-NHOM-01] | E3 (h=1.39 ngoai 1.4-2.1 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH
+QC-002,L1,s01f05,4648,Cyclist,32.11,±10%,,,,no,nhom_mau=phan_viec
+QC-003,L1,s01f05,4797,Truck,21.62,±5%,,,,yes,nhom_mau=truck_bus; script: R_OCCLUDED(E8); nghi_ngo: E8 (co script) [R-NHOM-01] - CHUA XAC MINH
+QC-004,L1,s01f15,4799,Car,48.65,±5%,,,,no,nhom_mau=phan_viec
+QC-005,L1,s01f25,4682,Car,23.71,±5%,,,,yes,nhom_mau=phan_viec; nghi_ngo: E3 (w=2.19 ngoai 1.7-2.1 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH
+QC-006,L1,s01f25,4684,Car,6.71,±5%,,,,no,nhom_mau=phan_viec
+QC-007,L1,s01f45,4735,Car,49.24,±5%,,,,no,nhom_mau=phan_viec
+QC-008,L1,s01f45,4743,Cyclist,12.84,±10%,,,,yes,nhom_mau=phan_viec; nghi_ngo: E3 (l=1.52 ngoai 1.6-3.5 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH
+QC-009,L1,s01f45,4767,Pedestrian,21.58,±10%,,,,yes,nhom_mau=phan_viec; nghi_ngo: E3 (l=1.10 ngoai 0.3-0.9 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH
+QC-010,L1,s01f55,4781,Cyclist,34.50,±10%,,,,yes,nhom_mau=bay; nghi_ngo: E3 (w=0.45 ngoai 0.5-1.5 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH
+QC-011,L1,s01f55,4784,Cyclist,14.31,±10%,,,,no,nhom_mau=bay
+QC-012,L1,s01f55,4795,Cyclist,21.67,±10%,,,,yes,nhom_mau=bay; nghi_ngo: E3 (l=1.04 ngoai 1.6-3.5 theo Bang 4.3) [R-NHOM-06] - CHUA XAC MINH

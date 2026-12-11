@@ -47,3 +47,6 @@ __pycache__/
 !/docs/assets/cvat-demo/top-xoay.png
 !/docs/assets/cvat-demo/side-ha.png
 !/docs/assets/cvat-demo/front-noi.png
+
+# QC5 reviewer sheets (box IDs and labels only, no raw data).
+!/qc5-giao-viec/phieu/*.csv
