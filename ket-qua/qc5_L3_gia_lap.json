@@ -1,0 +1,17 @@
+{
+  "mode": "simulation",
+  "scenario": "all L3 cuboids pass; no missing objects in six frames",
+  "requested_by": "Quang",
+  "approval_source": "Quang reported lead permits simulation",
+  "source_snapshot": "snapshots/r2_L3_K2.csv",
+  "source_sha256": "8beb1cb6aaab154de87ae1b38f76468df2c63ad2fa13cfbb838fec6b9b15bf64",
+  "hypothetical_cuboids": 59,
+  "hypothetical_correct": 59,
+  "hypothetical_errors": 0,
+  "hypothetical_scanned_frames": 6,
+  "hypothetical_E5": 0,
+  "actual_visual_review_performed_for_this_output": false,
+  "actual_quality_verified": false,
+  "group_release_decision": null,
+  "not_valid_evidence_for_personal_improvement": true
+}
